@@ -1,0 +1,328 @@
+
+/* ======================================
+   GENERAL SETTINGS
+====================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: #171923;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ======================================
+   TAB BAR
+====================================== */
+
+.tab-bar {
+    height: 48px;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    background: #25242b;
+    padding: 5px 12px;
+    gap: 10px;
+}
+
+.tabs {
+    display: flex;
+    flex: 1;
+    height: 100%;
+    align-items: center;
+    gap: 5px;
+    overflow-x: auto;
+}
+
+.tab {
+    width: 220px;
+    min-width: 120px;
+    max-width: 220px;
+    height: 36px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: #41414d;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #555569;
+}
+
+.tab span {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: 13px;
+}
+
+.tab button {
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+#new-tab {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 6px;
+    background: #41414d;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+/* ======================================
+   TOOLBAR
+====================================== */
+
+.toolbar {
+    height: 55px;
+    min-height: 55px;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #25242b;
+}
+
+.navigation-buttons,
+.toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navigation-buttons button,
+.toolbar-actions button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.navigation-buttons button:hover,
+.toolbar-actions button:hover {
+    background: #41414d;
+}
+
+
+/* ======================================
+   ADDRESS BAR
+====================================== */
+
+#search-form {
+    flex: 1;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    border-radius: 25px;
+    background: #454c60;
+    gap: 10px;
+}
+
+.search-icon {
+    font-size: 14px;
+}
+
+#address-bar {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 14px;
+}
+
+#address-bar::placeholder {
+    color: #c5c5d0;
+}
+
+#go-button {
+    border: none;
+    background: transparent;
+    color: white;
+    padding: 8px;
+    cursor: pointer;
+}
+
+
+/* ======================================
+   MAIN CONTENT
+====================================== */
+
+#browser-content {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* ======================================
+   HOMEPAGE
+====================================== */
+
+.homepage {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(
+            circle at center,
+            #34315a,
+            #171923 70%
+        );
+    text-align: center;
+    gap: 16px;
+    padding: 20px;
+}
+
+.firefox-logo {
+    font-size: 75px;
+}
+
+.homepage h1 {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.homepage p {
+    color: #c5c5d0;
+    font-size: 15px;
+}
+
+
+/* ======================================
+   HOMEPAGE SEARCH
+====================================== */
+
+#homepage-search {
+    width: min(650px, 90%);
+    height: 55px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    background: #454c60;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#homepage-input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 15px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 15px;
+}
+
+#homepage-input::placeholder {
+    color: #d0d0d8;
+}
+
+#homepage-search button {
+    height: 100%;
+    padding: 0 25px;
+    border: none;
+    background: #8855e9;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#homepage-search button:hover {
+    background: #7040cb;
+}
+
+
+/* ======================================
+   QUICK LINKS
+====================================== */
+
+.quick-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.quick-links a {
+    min-width: 95px;
+    padding: 13px 18px;
+    border-radius: 8px;
+    background: #303444;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.quick-links a:hover {
+    background: #454c60;
+}
+
+
+/* ======================================
+   WEBPAGE CONTAINER
+====================================== */
+
+#webview-container {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.browser-view {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+/* ======================================
+   SCROLLBAR
+====================================== */
+
+.tabs::-webkit-scrollbar {
+    height: 4px;
+}
+
+.tabs::-webkit-scrollbar-thumb {
+    background: #555569;
+    border-radius: 5px;
+}

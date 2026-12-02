@@ -1,0 +1,13 @@
+
+{
+  "name": "firefox-mini-browser",
+  "version": "1.0.0",
+  "description": "Firefox inspired functional desktop web browser",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.6.0"
+  }
+}

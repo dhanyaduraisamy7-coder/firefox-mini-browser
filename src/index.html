@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Firefox Mini Browser</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Tab Bar -->
+
+    <header class="tab-bar">
+
+        <div class="tabs" id="tabs"></div>
+
+        <button id="new-tab" title="New Tab">+</button>
+
+    </header>
+
+
+    <!-- Navigation Toolbar -->
+
+    <nav class="toolbar">
+
+        <div class="navigation-buttons">
+
+            <button id="back" title="Go Back">←</button>
+            <button id="forward" title="Go Forward">→</button>
+            <button id="reload" title="Reload">⟳</button>
+            <button id="home" title="Home">⌂</button>
+
+        </div>
+
+
+        <!-- Address Bar -->
+
+        <form id="search-form">
+
+            <span class="search-icon">🔍</span>
+
+            <input
+                type="text"
+                id="address-bar"
+                placeholder="Search with Google or enter address"
+                autocomplete="off"
+            >
+
+            <button type="submit" id="go-button">
+                Go
+            </button>
+
+        </form>
+
+
+        <div class="toolbar-actions">
+
+            <button id="bookmark" title="Bookmark">☆</button>
+            <button id="history" title="History">◷</button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main Browser Content -->
+
+    <main id="browser-content">
+
+        <!-- Homepage -->
+
+        <section class="homepage" id="homepage">
+
+            <div class="firefox-logo">🦊</div>
+
+            <h1>Firefox Mini Browser</h1>
+
+            <p>Your browsing experience starts here.</p>
+
+
+            <form id="homepage-search">
+
+                <input
+                    type="text"
+                    id="homepage-input"
+                    placeholder="Search the web..."
+                    autocomplete="off"
+                >
+
+                <button type="submit">
+                    Search
+                </button>
+
+            </form>
+
+
+            <!-- Quick Links -->
+
+            <div class="quick-links">
+
+                <a href="https://www.google.com">Google</a>
+
+                <a href="https://www.youtube.com">YouTube</a>
+
+                <a href="https://github.com">GitHub</a>
+
+                <a href="https://www.wikipedia.org">Wikipedia</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Webpages are created dynamically by renderer.js -->
+
+        <div id="webview-container"></div>
+
+    </main>
+
+
+    <script src="renderer.js"></script>
+
+</body>
+
+</html>
